@@ -1,7 +1,7 @@
 # ESP32 NimBLE Standalone Server
 
 A lightweight, high-performance Bluetooth Low Energy (BLE) server implementation for ESP32 using the NimBLE stack. This project provides a simple API to initialize a BLE server and transmit telemetry data periodically, designed specifically to work with the [BLE Windows Desktop App](https://github.com/MhM-d/ble-windows-app).
-
+The BLE code and the BLE windows app have been developed to be a general code that can be used for a variaty of different applications and streaming data types. 
 ## 🚀 Key Features
 - **NimBLE Stack**: Uses the memory-efficient NimBLE host for lower RAM consumption compared to Bluedroid.
 - **Easy Initialization**: Start the server with a single function call.
