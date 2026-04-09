@@ -2,7 +2,7 @@
 
 static const char *BLE_TAG = "Nimble";
 
-static uint32_t BLE_Frame_Transmit[20] = {0};
+//static uint32_t BLE_Frame_Transmit[20] = {0};
 
 // Characteristic value handle
 static uint16_t gatt_srv_chr_val_handle;
